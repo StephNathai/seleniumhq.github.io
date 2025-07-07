@@ -31,7 +31,7 @@ jobs:
     - name: Checkout GitHub repo
       uses: actions/checkout@v4
     - name: Install Chrome for set binary test
-      uses: browser-actions/setup-chrome@v1
+      uses: browser-actions/setup-chrome@v2
       with:
         chrome-version: stable
       id: setup-chrome
